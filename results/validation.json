@@ -1,0 +1,249 @@
+[
+  {
+    "events": 10000,
+    "selected": 504,
+    "selected_mean_gev": 88.61320742262512,
+    "invalid_mass": 0,
+    "roundoff_clamped": 0,
+    "equivalence": {
+      "matching_masses": 10000,
+      "discrepancies": 0,
+      "max_absolute_gev": 0.0,
+      "max_relative": 0.0
+    },
+    "cms": {
+      "python": {
+        "matching_masses": 9999,
+        "discrepancies": 1,
+        "max_absolute_gev": 0.8291972087026647,
+        "max_relative": 0.10644106809872207,
+        "first_discrepancies": [
+          {
+            "index": 9438,
+            "run": 166701,
+            "event": 670692710,
+            "published_gev": 7.7902,
+            "calculated_gev": 6.961002791297335
+          }
+        ]
+      },
+      "numpy": {
+        "matching_masses": 9999,
+        "discrepancies": 1,
+        "max_absolute_gev": 0.8291972087026647,
+        "max_relative": 0.10644106809872207,
+        "first_discrepancies": [
+          {
+            "index": 9438,
+            "run": 166701,
+            "event": 670692710,
+            "published_gev": 7.7902,
+            "calculated_gev": 6.961002791297335
+          }
+        ]
+      }
+    }
+  },
+  {
+    "events": 50000,
+    "selected": 2285,
+    "selected_mean_gev": 88.26901860730827,
+    "invalid_mass": 1,
+    "roundoff_clamped": 0,
+    "equivalence": {
+      "matching_masses": 50000,
+      "discrepancies": 0,
+      "max_absolute_gev": 0.0,
+      "max_relative": 0.0
+    },
+    "cms": {
+      "python": {
+        "matching_masses": 49984,
+        "discrepancies": 16,
+        "max_absolute_gev": 0.8291972087026647,
+        "max_relative": 0.7636481954029563,
+        "first_discrepancies": [
+          {
+            "index": 9438,
+            "run": 166701,
+            "event": 670692710,
+            "published_gev": 7.7902,
+            "calculated_gev": 6.961002791297335
+          },
+          {
+            "index": 10707,
+            "run": 166701,
+            "event": 686040740,
+            "published_gev": 2.3431,
+            "calculated_gev": 2.312874350239897
+          },
+          {
+            "index": 11688,
+            "run": 166701,
+            "event": 698217930,
+            "published_gev": 0.5898,
+            "calculated_gev": 0.42149015409471285
+          },
+          {
+            "index": 12214,
+            "run": 166784,
+            "event": 11583695,
+            "published_gev": 1.2791,
+            "calculated_gev": 1.3147247544615774
+          },
+          {
+            "index": 13214,
+            "run": 166784,
+            "event": 22067635,
+            "published_gev": 1.4491,
+            "calculated_gev": 1.3751485192554955
+          }
+        ]
+      },
+      "numpy": {
+        "matching_masses": 49984,
+        "discrepancies": 16,
+        "max_absolute_gev": 0.8291972087026647,
+        "max_relative": 0.7636481954029563,
+        "first_discrepancies": [
+          {
+            "index": 9438,
+            "run": 166701,
+            "event": 670692710,
+            "published_gev": 7.7902,
+            "calculated_gev": 6.961002791297335
+          },
+          {
+            "index": 10707,
+            "run": 166701,
+            "event": 686040740,
+            "published_gev": 2.3431,
+            "calculated_gev": 2.312874350239897
+          },
+          {
+            "index": 11688,
+            "run": 166701,
+            "event": 698217930,
+            "published_gev": 0.5898,
+            "calculated_gev": 0.42149015409471285
+          },
+          {
+            "index": 12214,
+            "run": 166784,
+            "event": 11583695,
+            "published_gev": 1.2791,
+            "calculated_gev": 1.3147247544615774
+          },
+          {
+            "index": 13214,
+            "run": 166784,
+            "event": 22067635,
+            "published_gev": 1.4491,
+            "calculated_gev": 1.3751485192554955
+          }
+        ]
+      }
+    }
+  },
+  {
+    "events": 100000,
+    "selected": 6124,
+    "selected_mean_gev": 88.37808560988414,
+    "invalid_mass": 1,
+    "roundoff_clamped": 0,
+    "equivalence": {
+      "matching_masses": 100000,
+      "discrepancies": 0,
+      "max_absolute_gev": 0.0,
+      "max_relative": 0.0
+    },
+    "cms": {
+      "python": {
+        "matching_masses": 99960,
+        "discrepancies": 40,
+        "max_absolute_gev": 0.8291972087026647,
+        "max_relative": 0.7636481954029563,
+        "first_discrepancies": [
+          {
+            "index": 9438,
+            "run": 166701,
+            "event": 670692710,
+            "published_gev": 7.7902,
+            "calculated_gev": 6.961002791297335
+          },
+          {
+            "index": 10707,
+            "run": 166701,
+            "event": 686040740,
+            "published_gev": 2.3431,
+            "calculated_gev": 2.312874350239897
+          },
+          {
+            "index": 11688,
+            "run": 166701,
+            "event": 698217930,
+            "published_gev": 0.5898,
+            "calculated_gev": 0.42149015409471285
+          },
+          {
+            "index": 12214,
+            "run": 166784,
+            "event": 11583695,
+            "published_gev": 1.2791,
+            "calculated_gev": 1.3147247544615774
+          },
+          {
+            "index": 13214,
+            "run": 166784,
+            "event": 22067635,
+            "published_gev": 1.4491,
+            "calculated_gev": 1.3751485192554955
+          }
+        ]
+      },
+      "numpy": {
+        "matching_masses": 99960,
+        "discrepancies": 40,
+        "max_absolute_gev": 0.8291972087026647,
+        "max_relative": 0.7636481954029563,
+        "first_discrepancies": [
+          {
+            "index": 9438,
+            "run": 166701,
+            "event": 670692710,
+            "published_gev": 7.7902,
+            "calculated_gev": 6.961002791297335
+          },
+          {
+            "index": 10707,
+            "run": 166701,
+            "event": 686040740,
+            "published_gev": 2.3431,
+            "calculated_gev": 2.312874350239897
+          },
+          {
+            "index": 11688,
+            "run": 166701,
+            "event": 698217930,
+            "published_gev": 0.5898,
+            "calculated_gev": 0.42149015409471285
+          },
+          {
+            "index": 12214,
+            "run": 166784,
+            "event": 11583695,
+            "published_gev": 1.2791,
+            "calculated_gev": 1.3147247544615774
+          },
+          {
+            "index": 13214,
+            "run": 166784,
+            "event": 22067635,
+            "published_gev": 1.4491,
+            "calculated_gev": 1.3751485192554955
+          }
+        ]
+      }
+    }
+  }
+]

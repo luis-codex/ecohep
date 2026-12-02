@@ -1,0 +1,40 @@
+{
+  "events": 100000,
+  "within_rounding_envelope": 100000,
+  "discrepancies": 40,
+  "discrepancies_within_rounding_envelope": 40,
+  "invalid_calculations": 1,
+  "invalid_within_rounding_envelope": 1,
+  "discrepancy_masses_gev": {
+    "count": 40,
+    "median": 0.75665,
+    "max": 25.8176,
+    "selected": 0
+  },
+  "worst_relative": {
+    "run": 166033,
+    "event": 442121755,
+    "published_gev": 0.3752,
+    "calculated_gev": 0.08867919708481081,
+    "mass_squared_gev2": 0.007863999995606719,
+    "rounding_radius_gev2": 0.20171463,
+    "mass_low_gev": 0.0,
+    "mass_high_gev": 0.45779758627105793,
+    "within_rounding_envelope": true,
+    "relative_error": 0.7636481954029563
+  },
+  "invalid_examples": [
+    {
+      "run": 166784,
+      "event": 47703178,
+      "published_gev": 0.4148,
+      "calculated_gev": null,
+      "mass_squared_gev2": -0.029438650009979028,
+      "rounding_radius_gev2": 0.47817652000000005,
+      "mass_low_gev": 0.0,
+      "mass_high_gev": 0.6698789965284933,
+      "within_rounding_envelope": true
+    }
+  ],
+  "outside_envelope_examples": []
+}
