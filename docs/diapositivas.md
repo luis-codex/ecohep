@@ -1,6 +1,6 @@
 # EcoHEP · Guion de defensa
 
-Presentación de 11 diapositivas para 12 a 15 minutos. [Archivo de PowerPoint](EcoHEP_defensa.pptx)
+Presentación de 11 diapositivas para 12 a 15 minutos. [PDF](EcoHEP_defensa.pdf) · [PowerPoint](EcoHEP_defensa.pptx)
 
 | # | Diapositiva | Qué mostrar |
 |--:|-------------|------------|

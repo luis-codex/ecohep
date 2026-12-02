@@ -145,6 +145,17 @@ def main():
         19,
         LIGHT,
     )
+    text(
+        slide,
+        "EcoHEP es un proyecto académico del programa de preparación de la ESPE. "
+        "No es una colaboración oficial con CERN.",
+        0.74,
+        6.36,
+        11.75,
+        0.35,
+        14,
+        LIGHT,
+    )
 
     slide = add_slide(deck, "Datos CMS y CERN openlab")
     section(
